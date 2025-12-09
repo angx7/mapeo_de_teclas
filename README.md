@@ -1,4 +1,4 @@
-````markdown
+
 # 🎹 Mapeo de teclas de piano con YOLO
 
 Este repositorio contiene los recursos y scripts para detectar y mapear teclas de piano usando **modelos YOLO** y **visión por computadora en Python**.  
@@ -106,19 +106,6 @@ yolo detect train \
 
 Ajusta parámetros según tus necesidades.
 
----
-
-## 📚 Contexto académico
-
-Este proyecto puede utilizarse en cursos de:
-
-* Procesamiento digital de imágenes
-* Visión por computadora
-* Detección de objetos
-* Proyectos relacionados con análisis musical o interfaces inteligentes
-
----
-
 ## 👤 Autores
 
 Desarrollado por:
@@ -128,8 +115,3 @@ Desarrollado por:
 * Abraham Rodríguez Contreras [@bardodepacotilla2912](https://github.com/bardodepacotilla2912)
 * Sergio Ernesto Rosas Ducoing [@SergioErnestoRosasDucoing](https://github.com/SergioErnestoRosasDucoing)
 * Héctor Javier Adrián Zaragoza [@TachyonSlash](https://github.com/TachyonSlash)
-
-```
-
-Si quieres, también te genero una versión con badges (Python, YOLO, licencia, estado del repo…), o una versión más formal para entrega escolar.
-```
